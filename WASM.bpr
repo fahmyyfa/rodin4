@@ -1,0 +1,1326 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.prFile version="1">
+    <org.eventb.core.prProof name="INITIALISATION/inv1/INV" org.eventb.core.confidence="0" org.eventb.core.prFresh="" org.eventb.core.prHyps="">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p0" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p1,p2,p3,p4,p5"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p6" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p7,p8,p9"/>
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'">
+                        <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p1"/>
+                        <org.eventb.core.prHypAction name="HIDE1" org.eventb.core.prHyps="p2"/>
+                        <org.eventb.core.prHypAction name="HIDE2" org.eventb.core.prHyps="p3"/>
+                        <org.eventb.core.prHypAction name="HIDE3" org.eventb.core.prHyps="p4"/>
+                        <org.eventb.core.prHypAction name="HIDE4" org.eventb.core.prHyps="p5"/>
+                        <org.eventb.core.prHypAction name="HIDE5" org.eventb.core.prHyps="p7"/>
+                        <org.eventb.core.prHypAction name="HIDE6" org.eventb.core.prHyps="p8"/>
+                        <org.eventb.core.prHypAction name="HIDE7" org.eventb.core.prHyps="p9"/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="INITIALISATION/inv4/INV" org.eventb.core.confidence="0" org.eventb.core.prFresh="" org.eventb.core.prHyps="">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p0" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p1,p2,p3,p4,p5"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p6" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p7,p8,p9"/>
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'">
+                        <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p1"/>
+                        <org.eventb.core.prHypAction name="HIDE1" org.eventb.core.prHyps="p2"/>
+                        <org.eventb.core.prHypAction name="HIDE2" org.eventb.core.prHyps="p3"/>
+                        <org.eventb.core.prHypAction name="HIDE3" org.eventb.core.prHyps="p4"/>
+                        <org.eventb.core.prHypAction name="HIDE4" org.eventb.core.prHyps="p5"/>
+                        <org.eventb.core.prHypAction name="HIDE5" org.eventb.core.prHyps="p7"/>
+                        <org.eventb.core.prHypAction name="HIDE6" org.eventb.core.prHyps="p8"/>
+                        <org.eventb.core.prHypAction name="HIDE7" org.eventb.core.prHyps="p9"/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="INITIALISATION/act5/FIS" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="" org.eventb.core.prSets="AUTHORIZED_USERS,ROLES">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p11">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p1" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p2,p3,p4,p5,p6"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p7" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p8,p9,p10"/>
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p11" org.eventb.core.prHyps=""/>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="AUTHORIZED_USERS ↔ ROLES≠(∅ ⦂ ℙ(ℙ(AUTHORIZED_USERS×ROLES)))"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="Login/inv1/INV" org.eventb.core.confidence="0" org.eventb.core.prFresh="" org.eventb.core.prHyps="">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p0" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p1,p2,p3,p4,p5"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p6" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p7,p8,p9"/>
+                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p10" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p11,p12"/>
+                <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p13" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p14,p15"/>
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'">
+                        <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p16"/>
+                        <org.eventb.core.prHypAction name="HIDE1" org.eventb.core.prHyps="p17"/>
+                        <org.eventb.core.prHypAction name="HIDE2" org.eventb.core.prHyps="p18"/>
+                        <org.eventb.core.prHypAction name="HIDE3" org.eventb.core.prHyps="p1"/>
+                        <org.eventb.core.prHypAction name="HIDE4" org.eventb.core.prHyps="p2"/>
+                        <org.eventb.core.prHypAction name="HIDE5" org.eventb.core.prHyps="p3"/>
+                        <org.eventb.core.prHypAction name="HIDE6" org.eventb.core.prHyps="p4"/>
+                        <org.eventb.core.prHypAction name="HIDE7" org.eventb.core.prHyps="p5"/>
+                        <org.eventb.core.prHypAction name="HIDE8" org.eventb.core.prHyps="p7"/>
+                        <org.eventb.core.prHypAction name="HIDE9" org.eventb.core.prHyps="p8"/>
+                        <org.eventb.core.prHypAction name="HIDE10" org.eventb.core.prHyps="p9"/>
+                        <org.eventb.core.prHypAction name="HIDE11" org.eventb.core.prHyps="p11"/>
+                        <org.eventb.core.prHypAction name="HIDE12" org.eventb.core.prHyps="p14"/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="s∈SESSIONS∧s∉dom(sessions)">
+            <org.eventb.core.prIdent name="AUTHORIZED_USERS" org.eventb.core.type="ℙ(AUTHORIZED_USERS)"/>
+            <org.eventb.core.prIdent name="SESSIONS" org.eventb.core.type="ℙ(SESSIONS)"/>
+            <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+            <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="u∈AUTHORIZED_USERS">
+            <org.eventb.core.prIdent name="AUTHORIZED_USERS" org.eventb.core.type="ℙ(AUTHORIZED_USERS)"/>
+            <org.eventb.core.prIdent name="u" org.eventb.core.type="AUTHORIZED_USERS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p18" org.eventb.core.predicate="markAsDeleted⊆PATIENTS × CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="markAsDeleted" org.eventb.core.type="ℙ(PATIENTS×CONSENTS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="¬s∈dom(sessions)">
+            <org.eventb.core.prIdent name="AUTHORIZED_USERS" org.eventb.core.type="ℙ(AUTHORIZED_USERS)"/>
+            <org.eventb.core.prIdent name="SESSIONS" org.eventb.core.type="ℙ(SESSIONS)"/>
+            <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+            <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="u∈AUTHORIZED_USERS∧u∉ran(sessions)">
+            <org.eventb.core.prIdent name="AUTHORIZED_USERS" org.eventb.core.type="ℙ(AUTHORIZED_USERS)"/>
+            <org.eventb.core.prIdent name="SESSIONS" org.eventb.core.type="ℙ(SESSIONS)"/>
+            <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+            <org.eventb.core.prIdent name="u" org.eventb.core.type="AUTHORIZED_USERS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="¬u∈ran(sessions)">
+            <org.eventb.core.prIdent name="AUTHORIZED_USERS" org.eventb.core.type="ℙ(AUTHORIZED_USERS)"/>
+            <org.eventb.core.prIdent name="SESSIONS" org.eventb.core.type="ℙ(SESSIONS)"/>
+            <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+            <org.eventb.core.prIdent name="u" org.eventb.core.type="AUTHORIZED_USERS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="s∈SESSIONS">
+            <org.eventb.core.prIdent name="SESSIONS" org.eventb.core.type="ℙ(SESSIONS)"/>
+            <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="userRoles∈AUTHORIZED_USERS ↔ ROLES">
+            <org.eventb.core.prIdent name="AUTHORIZED_USERS" org.eventb.core.type="ℙ(AUTHORIZED_USERS)"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+            <org.eventb.core.prIdent name="userRoles" org.eventb.core.type="ℙ(AUTHORIZED_USERS×ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="pc∈PATIENTS ↔ CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="pc" org.eventb.core.type="ℙ(PATIENTS×CONSENTS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="CreateWithdrawal/grd2/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2" org.eventb.core.prSets="AUTHORIZED_USERS,SESSIONS">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="generalized MP" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2">
+            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p3">
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p3" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p14">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p5,p6,p7,p8,p9"/>
+                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p10" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p11,p12,p13"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p14" org.eventb.core.prHyps=""/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+        <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="⊤∧⊤"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="s∈dom(sessions)"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="s∈dom(sessions)∧sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL3"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="CreateWithdrawal/grd3/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2" org.eventb.core.prSets="AUTHORIZED_USERS,SESSIONS">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="generalized MP" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2">
+            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p3">
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p3" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p14">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p5,p6,p7,p8,p9"/>
+                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p10" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p11,p12,p13"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p14" org.eventb.core.prHyps=""/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+        <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="⊤∧⊤"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="s∈dom(sessions)"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="s∈dom(sessions)∧sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL3"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="ApproveWithdrawal/grd2/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2" org.eventb.core.prSets="AUTHORIZED_USERS,SESSIONS">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="generalized MP" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2">
+            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p3">
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p3" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p14">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p5,p6,p7,p8,p9"/>
+                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p10" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p11,p12,p13"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p14" org.eventb.core.prHyps=""/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+        <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="⊤∧⊤"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="s∈dom(sessions)"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="s∈dom(sessions)∧sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL3"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="ApproveWithdrawal/grd3/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2" org.eventb.core.prSets="AUTHORIZED_USERS,SESSIONS">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="generalized MP" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2">
+            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p3">
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p3" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p14">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p5,p6,p7,p8,p9"/>
+                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p10" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p11,p12,p13"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p14" org.eventb.core.prHyps=""/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+        <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="⊤∧⊤"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="s∈dom(sessions)"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="s∈dom(sessions)∧sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL3"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="RejectWithdrawal/grd2/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2" org.eventb.core.prSets="AUTHORIZED_USERS,SESSIONS">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="generalized MP" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2">
+            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p3">
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p3" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p14">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p5,p6,p7,p8,p9"/>
+                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p10" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p11,p12,p13"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p14" org.eventb.core.prHyps=""/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+        <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="⊤∧⊤"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="s∈dom(sessions)"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="s∈dom(sessions)∧sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL3"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="RejectWithdrawal/grd3/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2" org.eventb.core.prSets="AUTHORIZED_USERS,SESSIONS">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="generalized MP" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2">
+            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p3">
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p3" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p14">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p5,p6,p7,p8,p9"/>
+                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p10" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p11,p12,p13"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p14" org.eventb.core.prHyps=""/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+        <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="⊤∧⊤"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="s∈dom(sessions)"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="s∈dom(sessions)∧sessions∈SESSIONS ⇸ AUTHORIZED_USERS"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL3"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="Logout/inv1/INV" org.eventb.core.confidence="0" org.eventb.core.prFresh="" org.eventb.core.prHyps="">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p0" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p1,p2,p3,p4,p5"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p6" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p7,p8,p9"/>
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'">
+                        <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p10"/>
+                        <org.eventb.core.prHypAction name="HIDE1" org.eventb.core.prHyps="p11"/>
+                        <org.eventb.core.prHypAction name="HIDE2" org.eventb.core.prHyps="p12"/>
+                        <org.eventb.core.prHypAction name="HIDE3" org.eventb.core.prHyps="p1"/>
+                        <org.eventb.core.prHypAction name="HIDE4" org.eventb.core.prHyps="p2"/>
+                        <org.eventb.core.prHypAction name="HIDE5" org.eventb.core.prHyps="p3"/>
+                        <org.eventb.core.prHypAction name="HIDE6" org.eventb.core.prHyps="p4"/>
+                        <org.eventb.core.prHypAction name="HIDE7" org.eventb.core.prHyps="p5"/>
+                        <org.eventb.core.prHypAction name="HIDE8" org.eventb.core.prHyps="p7"/>
+                        <org.eventb.core.prHypAction name="HIDE9" org.eventb.core.prHyps="p8"/>
+                        <org.eventb.core.prHypAction name="HIDE10" org.eventb.core.prHyps="p9"/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="markAsDeleted⊆PATIENTS × CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="markAsDeleted" org.eventb.core.type="ℙ(PATIENTS×CONSENTS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="userRoles∈AUTHORIZED_USERS ↔ ROLES">
+            <org.eventb.core.prIdent name="AUTHORIZED_USERS" org.eventb.core.type="ℙ(AUTHORIZED_USERS)"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+            <org.eventb.core.prIdent name="userRoles" org.eventb.core.type="ℙ(AUTHORIZED_USERS×ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="pc∈PATIENTS ↔ CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="pc" org.eventb.core.type="ℙ(PATIENTS×CONSENTS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="CreateWithdrawal/inv4/INV" org.eventb.core.confidence="0" org.eventb.core.prFresh="" org.eventb.core.prHyps="p0" org.eventb.core.prSets="AUTHORIZED_USERS,ROLES,SESSIONS">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p1" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p2,p3,p4,p5,p6"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p7" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p8,p9,p10"/>
+                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p11" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p12"/>
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'">
+                        <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p13"/>
+                        <org.eventb.core.prHypAction name="HIDE1" org.eventb.core.prHyps="p14"/>
+                        <org.eventb.core.prHypAction name="HIDE2" org.eventb.core.prHyps="p15"/>
+                        <org.eventb.core.prHypAction name="HIDE3" org.eventb.core.prHyps="p16"/>
+                        <org.eventb.core.prHypAction name="HIDE4" org.eventb.core.prHyps="p17"/>
+                        <org.eventb.core.prHypAction name="HIDE5" org.eventb.core.prHyps="p2"/>
+                        <org.eventb.core.prHypAction name="HIDE6" org.eventb.core.prHyps="p3"/>
+                        <org.eventb.core.prHypAction name="HIDE7" org.eventb.core.prHyps="p4"/>
+                        <org.eventb.core.prHypAction name="HIDE8" org.eventb.core.prHyps="p5"/>
+                        <org.eventb.core.prHypAction name="HIDE9" org.eventb.core.prHyps="p6"/>
+                        <org.eventb.core.prHypAction name="HIDE10" org.eventb.core.prHyps="p8"/>
+                        <org.eventb.core.prHypAction name="HIDE11" org.eventb.core.prHyps="p9"/>
+                        <org.eventb.core.prHypAction name="HIDE12" org.eventb.core.prHyps="p10"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="One Point Rule in ∃r·r∈userRoles[{sessions(s)}]∧r=LegalStaff" org.eventb.core.prHyps="p0">
+                            <org.eventb.core.prAnte name="'">
+                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p0" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p18"/>
+                            </org.eventb.core.prAnte>
+                            <org.eventb.core.prAnte name="(" org.eventb.core.prGoal="p19">
+                                <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p0"/>
+                                <org.eventb.core.prRule name="r3" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p19" org.eventb.core.prHyps=""/>
+                            </org.eventb.core.prAnte>
+                        </org.eventb.core.prRule>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+        <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+        <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+        <org.eventb.core.prIdent name="userRoles" org.eventb.core.type="ℙ(AUTHORIZED_USERS×ROLES)"/>
+        <org.eventb.core.prPred name="p18" org.eventb.core.predicate="LegalStaff∈userRoles[{sessions(s)}]"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="LegalStaff∈ROLES"/>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="c∈CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="c" org.eventb.core.type="CONSENTS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p19" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="markAsDeleted⊆PATIENTS × CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="markAsDeleted" org.eventb.core.type="ℙ(PATIENTS×CONSENTS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="∃r⦂ROLES·r∈userRoles[{sessions(s)}]∧r=LegalStaff"/>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="p∈PATIENTS">
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="p" org.eventb.core.type="PATIENTS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="p ↦ c∉dom(withdrawalState)">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="c" org.eventb.core.type="CONSENTS"/>
+            <org.eventb.core.prIdent name="p" org.eventb.core.type="PATIENTS"/>
+            <org.eventb.core.prIdent name="withdrawalState" org.eventb.core.type="ℙ(PATIENTS×CONSENTS×STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="userRoles∈AUTHORIZED_USERS ↔ ROLES"/>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="pc∈PATIENTS ↔ CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="pc" org.eventb.core.type="ℙ(PATIENTS×CONSENTS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="¬p ↦ c∈dom(withdrawalState)">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="c" org.eventb.core.type="CONSENTS"/>
+            <org.eventb.core.prIdent name="p" org.eventb.core.type="PATIENTS"/>
+            <org.eventb.core.prIdent name="withdrawalState" org.eventb.core.type="ℙ(PATIENTS×CONSENTS×STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r3" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.onePointRule:2"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="ApproveWithdrawal/grd6/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2" org.eventb.core.prSets="CONSENTS,PATIENTS,STATUSES">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="generalized MP" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2">
+            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p3">
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p3" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p17">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p5,p6,p7,p8,p9"/>
+                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p10" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p11,p12,p13"/>
+                        <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p14" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p15,p16"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p17" org.eventb.core.prHyps=""/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="c" org.eventb.core.type="CONSENTS"/>
+        <org.eventb.core.prIdent name="p" org.eventb.core.type="PATIENTS"/>
+        <org.eventb.core.prIdent name="withdrawalState" org.eventb.core.type="ℙ(PATIENTS×CONSENTS×STATUSES)"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="⊤∧⊤"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="c∈CONSENTS"/>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="p ↦ c∈dom(withdrawalState)∧withdrawalState∈PATIENTS × CONSENTS ⇸ STATUSES"/>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="p∈PATIENTS"/>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="p ↦ c∈dom(withdrawalState)"/>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="withdrawalState∈PATIENTS × CONSENTS ⇸ STATUSES"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="p∈PATIENTS∧c∈CONSENTS"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL3"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="ApproveWithdrawal/inv4/INV" org.eventb.core.confidence="0" org.eventb.core.prFresh="" org.eventb.core.prHyps="p0" org.eventb.core.prSets="AUTHORIZED_USERS,ROLES,SESSIONS">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p1" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p2,p3,p4,p5,p6"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p7" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p8,p9,p10"/>
+                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p11" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p12,p13"/>
+                <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p14" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p15,p16"/>
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'">
+                        <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p17"/>
+                        <org.eventb.core.prHypAction name="HIDE1" org.eventb.core.prHyps="p18"/>
+                        <org.eventb.core.prHypAction name="HIDE2" org.eventb.core.prHyps="p19"/>
+                        <org.eventb.core.prHypAction name="HIDE3" org.eventb.core.prHyps="p2"/>
+                        <org.eventb.core.prHypAction name="HIDE4" org.eventb.core.prHyps="p3"/>
+                        <org.eventb.core.prHypAction name="HIDE5" org.eventb.core.prHyps="p4"/>
+                        <org.eventb.core.prHypAction name="HIDE6" org.eventb.core.prHyps="p5"/>
+                        <org.eventb.core.prHypAction name="HIDE7" org.eventb.core.prHyps="p6"/>
+                        <org.eventb.core.prHypAction name="HIDE8" org.eventb.core.prHyps="p8"/>
+                        <org.eventb.core.prHypAction name="HIDE9" org.eventb.core.prHyps="p9"/>
+                        <org.eventb.core.prHypAction name="HIDE10" org.eventb.core.prHyps="p10"/>
+                        <org.eventb.core.prHypAction name="HIDE11" org.eventb.core.prHyps="p12"/>
+                        <org.eventb.core.prHypAction name="HIDE12" org.eventb.core.prHyps="p13"/>
+                        <org.eventb.core.prHypAction name="HIDE13" org.eventb.core.prHyps="p15"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="One Point Rule in ∃r·r∈userRoles[{sessions(s)}]∧r=LegalApprover" org.eventb.core.prHyps="p0">
+                            <org.eventb.core.prAnte name="'">
+                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p0" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
+                            </org.eventb.core.prAnte>
+                            <org.eventb.core.prAnte name="(" org.eventb.core.prGoal="p21">
+                                <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p0"/>
+                                <org.eventb.core.prRule name="r3" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p21" org.eventb.core.prHyps=""/>
+                            </org.eventb.core.prAnte>
+                        </org.eventb.core.prRule>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+        <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+        <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+        <org.eventb.core.prIdent name="userRoles" org.eventb.core.type="ℙ(AUTHORIZED_USERS×ROLES)"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="c∈CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="c" org.eventb.core.type="CONSENTS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p21" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="∃r⦂ROLES·r∈userRoles[{sessions(s)}]∧r=LegalApprover"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="canWithdraw=TRUE">
+            <org.eventb.core.prIdent name="canWithdraw" org.eventb.core.type="BOOL"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p19" org.eventb.core.predicate="markAsDeleted⊆PATIENTS × CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="markAsDeleted" org.eventb.core.type="ℙ(PATIENTS×CONSENTS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="p∈PATIENTS">
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="p" org.eventb.core.type="PATIENTS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p20" org.eventb.core.predicate="LegalApprover∈userRoles[{sessions(s)}]"/>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="canWithdraw∈BOOL">
+            <org.eventb.core.prIdent name="canWithdraw" org.eventb.core.type="BOOL"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="userRoles∈AUTHORIZED_USERS ↔ ROLES"/>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="LegalApprover∈ROLES"/>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="p∈PATIENTS∧c∈CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="c" org.eventb.core.type="CONSENTS"/>
+            <org.eventb.core.prIdent name="p" org.eventb.core.type="PATIENTS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p18" org.eventb.core.predicate="pc∈PATIENTS ↔ CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="pc" org.eventb.core.type="ℙ(PATIENTS×CONSENTS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="canWithdraw∈BOOL∧canWithdraw=TRUE">
+            <org.eventb.core.prIdent name="canWithdraw" org.eventb.core.type="BOOL"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r3" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.onePointRule:2"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="RejectWithdrawal/grd6/WD" org.eventb.core.confidence="1000" org.eventb.core.prFresh="" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2" org.eventb.core.prSets="CONSENTS,PATIENTS,STATUSES">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="generalized MP" org.eventb.core.prGoal="p0" org.eventb.core.prHyps="p1,p2">
+            <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p3">
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prGoal="p3" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'" org.eventb.core.prGoal="p17">
+                        <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p4" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p5,p6,p7,p8,p9"/>
+                        <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p10" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p11,p12,p13"/>
+                        <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p14" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p15,p16"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p17" org.eventb.core.prHyps=""/>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="c" org.eventb.core.type="CONSENTS"/>
+        <org.eventb.core.prIdent name="p" org.eventb.core.type="PATIENTS"/>
+        <org.eventb.core.prIdent name="withdrawalState" org.eventb.core.type="ℙ(PATIENTS×CONSENTS×STATUSES)"/>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="⊤∧⊤"/>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="c∈CONSENTS"/>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="p ↦ c∈dom(withdrawalState)∧withdrawalState∈PATIENTS × CONSENTS ⇸ STATUSES"/>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="p∈PATIENTS"/>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="p ↦ c∈dom(withdrawalState)"/>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="withdrawalState∈PATIENTS × CONSENTS ⇸ STATUSES"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="ROLES" org.eventb.core.type="ℙ(ROLES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="p∈PATIENTS∧c∈CONSENTS"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.genMPL3"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+    </org.eventb.core.prProof>
+    <org.eventb.core.prProof name="RejectWithdrawal/inv4/INV" org.eventb.core.confidence="0" org.eventb.core.prFresh="" org.eventb.core.prHyps="p0" org.eventb.core.prSets="AUTHORIZED_USERS,ROLES,SESSIONS">
+        <org.eventb.core.lang name="L"/>
+        <org.eventb.core.prRule name="r0" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="simplification rewrites" org.eventb.core.prHyps="">
+            <org.eventb.core.prAnte name="'">
+                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p1" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p2,p3,p4,p5,p6"/>
+                <org.eventb.core.prHypAction name="REWRITE1" org.eventb.core.prHidden="p7" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p8,p9,p10"/>
+                <org.eventb.core.prHypAction name="REWRITE2" org.eventb.core.prHidden="p11" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p12,p13"/>
+                <org.eventb.core.prHypAction name="REWRITE3" org.eventb.core.prHidden="p14" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p15,p16"/>
+                <org.eventb.core.prRule name="r1" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="type rewrites" org.eventb.core.prHyps="">
+                    <org.eventb.core.prAnte name="'">
+                        <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p17"/>
+                        <org.eventb.core.prHypAction name="HIDE1" org.eventb.core.prHyps="p18"/>
+                        <org.eventb.core.prHypAction name="HIDE2" org.eventb.core.prHyps="p19"/>
+                        <org.eventb.core.prHypAction name="HIDE3" org.eventb.core.prHyps="p2"/>
+                        <org.eventb.core.prHypAction name="HIDE4" org.eventb.core.prHyps="p3"/>
+                        <org.eventb.core.prHypAction name="HIDE5" org.eventb.core.prHyps="p4"/>
+                        <org.eventb.core.prHypAction name="HIDE6" org.eventb.core.prHyps="p5"/>
+                        <org.eventb.core.prHypAction name="HIDE7" org.eventb.core.prHyps="p6"/>
+                        <org.eventb.core.prHypAction name="HIDE8" org.eventb.core.prHyps="p8"/>
+                        <org.eventb.core.prHypAction name="HIDE9" org.eventb.core.prHyps="p9"/>
+                        <org.eventb.core.prHypAction name="HIDE10" org.eventb.core.prHyps="p10"/>
+                        <org.eventb.core.prHypAction name="HIDE11" org.eventb.core.prHyps="p12"/>
+                        <org.eventb.core.prHypAction name="HIDE12" org.eventb.core.prHyps="p13"/>
+                        <org.eventb.core.prHypAction name="HIDE13" org.eventb.core.prHyps="p15"/>
+                        <org.eventb.core.prRule name="r2" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="One Point Rule in ∃r·r∈userRoles[{sessions(s)}]∧r=LegalApprover" org.eventb.core.prHyps="p0">
+                            <org.eventb.core.prAnte name="'">
+                                <org.eventb.core.prHypAction name="REWRITE0" org.eventb.core.prHidden="p0" org.eventb.core.prHyps="" org.eventb.core.prInfHyps="p20"/>
+                            </org.eventb.core.prAnte>
+                            <org.eventb.core.prAnte name="(" org.eventb.core.prGoal="p21">
+                                <org.eventb.core.prHypAction name="HIDE0" org.eventb.core.prHyps="p0"/>
+                                <org.eventb.core.prRule name="r3" org.eventb.core.confidence="1000" org.eventb.core.prDisplay="⊤ goal" org.eventb.core.prGoal="p21" org.eventb.core.prHyps=""/>
+                            </org.eventb.core.prAnte>
+                        </org.eventb.core.prRule>
+                    </org.eventb.core.prAnte>
+                </org.eventb.core.prRule>
+            </org.eventb.core.prAnte>
+        </org.eventb.core.prRule>
+        <org.eventb.core.prIdent name="LegalApprover" org.eventb.core.type="ROLES"/>
+        <org.eventb.core.prIdent name="s" org.eventb.core.type="SESSIONS"/>
+        <org.eventb.core.prIdent name="sessions" org.eventb.core.type="ℙ(SESSIONS×AUTHORIZED_USERS)"/>
+        <org.eventb.core.prIdent name="userRoles" org.eventb.core.type="ℙ(AUTHORIZED_USERS×ROLES)"/>
+        <org.eventb.core.prPred name="p5" org.eventb.core.predicate="LegalStaff∈ROLES">
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p10" org.eventb.core.predicate="Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p13" org.eventb.core.predicate="c∈CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="c" org.eventb.core.type="CONSENTS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p21" org.eventb.core.predicate="⊤"/>
+        <org.eventb.core.prPred name="p0" org.eventb.core.predicate="∃r⦂ROLES·r∈userRoles[{sessions(s)}]∧r=LegalApprover"/>
+        <org.eventb.core.prPred name="p9" org.eventb.core.predicate="Approved∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p2" org.eventb.core.predicate="NursingStaff∈ROLES">
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p3" org.eventb.core.predicate="Oncologist∈ROLES">
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p7" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES">
+            <org.eventb.core.prIdent name="Approved" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="Rejected" org.eventb.core.type="STATUSES"/>
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p19" org.eventb.core.predicate="markAsDeleted⊆PATIENTS × CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="markAsDeleted" org.eventb.core.type="ℙ(PATIENTS×CONSENTS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p12" org.eventb.core.predicate="p∈PATIENTS">
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="p" org.eventb.core.type="PATIENTS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p20" org.eventb.core.predicate="LegalApprover∈userRoles[{sessions(s)}]"/>
+        <org.eventb.core.prPred name="p15" org.eventb.core.predicate="canWithdraw∈BOOL">
+            <org.eventb.core.prIdent name="canWithdraw" org.eventb.core.type="BOOL"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p1" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="LegalStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="NursingStaff" org.eventb.core.type="ROLES"/>
+            <org.eventb.core.prIdent name="Oncologist" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p8" org.eventb.core.predicate="Void∈STATUSES">
+            <org.eventb.core.prIdent name="STATUSES" org.eventb.core.type="ℙ(STATUSES)"/>
+            <org.eventb.core.prIdent name="Void" org.eventb.core.type="STATUSES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p4" org.eventb.core.predicate="LabStaff∈ROLES">
+            <org.eventb.core.prIdent name="LabStaff" org.eventb.core.type="ROLES"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p16" org.eventb.core.predicate="canWithdraw=FALSE">
+            <org.eventb.core.prIdent name="canWithdraw" org.eventb.core.type="BOOL"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p17" org.eventb.core.predicate="userRoles∈AUTHORIZED_USERS ↔ ROLES"/>
+        <org.eventb.core.prPred name="p6" org.eventb.core.predicate="LegalApprover∈ROLES"/>
+        <org.eventb.core.prPred name="p11" org.eventb.core.predicate="p∈PATIENTS∧c∈CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="c" org.eventb.core.type="CONSENTS"/>
+            <org.eventb.core.prIdent name="p" org.eventb.core.type="PATIENTS"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p18" org.eventb.core.predicate="pc∈PATIENTS ↔ CONSENTS">
+            <org.eventb.core.prIdent name="CONSENTS" org.eventb.core.type="ℙ(CONSENTS)"/>
+            <org.eventb.core.prIdent name="PATIENTS" org.eventb.core.type="ℙ(PATIENTS)"/>
+            <org.eventb.core.prIdent name="pc" org.eventb.core.type="ℙ(PATIENTS×CONSENTS)"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prPred name="p14" org.eventb.core.predicate="canWithdraw∈BOOL∧canWithdraw=FALSE">
+            <org.eventb.core.prIdent name="canWithdraw" org.eventb.core.type="BOOL"/>
+        </org.eventb.core.prPred>
+        <org.eventb.core.prReas name="r3" org.eventb.core.prRID="org.eventb.core.seqprover.trueGoal"/>
+        <org.eventb.core.prReas name="r0" org.eventb.core.prRID="org.eventb.core.seqprover.autoRewritesL4:0"/>
+        <org.eventb.core.prReas name="r1" org.eventb.core.prRID="org.eventb.core.seqprover.typeRewrites:1"/>
+        <org.eventb.core.prReas name="r2" org.eventb.core.prRID="org.eventb.core.seqprover.onePointRule:2"/>
+    </org.eventb.core.prProof>
+</org.eventb.core.prFile>

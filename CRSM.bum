@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.machineFile org.eventb.core.configuration="org.eventb.core.fwd" version="5">
+    <org.eventb.core.event name="'" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="INITIALISATION">
+        <org.eventb.core.action name="'" org.eventb.core.assignment="sessions ≔ ∅" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="pc ≔ ∅" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="isConsentExpired ≔ ∅" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="markAsDeleted ≔ ∅" org.eventb.core.label="act4"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="markAsReceived ≔ ∅" org.eventb.core.label="act5"/>
+        <org.eventb.core.action name="," org.eventb.core.assignment="consentRenewalState ≔ ∅" org.eventb.core.label="act6"/>
+        <org.eventb.core.action name="-" org.eventb.core.assignment="userRoles :∈ AUTHORIZED_USERS ↔ ROLES" org.eventb.core.label="act7"/>
+    </org.eventb.core.event>
+    <org.eventb.core.seesContext name="(" org.eventb.core.target="ConsentCtx"/>
+    <org.eventb.core.variable name=")" org.eventb.core.identifier="sessions"/>
+    <org.eventb.core.variable name="*" org.eventb.core.identifier="userRoles"/>
+    <org.eventb.core.variable name="+" org.eventb.core.identifier="pc"/>
+    <org.eventb.core.variable name="," org.eventb.core.identifier="isConsentExpired"/>
+    <org.eventb.core.variable name="-" org.eventb.core.identifier="markAsDeleted"/>
+    <org.eventb.core.variable name="." org.eventb.core.identifier="markAsReceived"/>
+    <org.eventb.core.variable name="/" org.eventb.core.identifier="consentRenewalState"/>
+    <org.eventb.core.invariant name="0" org.eventb.core.label="inv1" org.eventb.core.predicate="sessions ∈ SESSIONS ⇸ AUTHORIZED_USERS"/>
+    <org.eventb.core.invariant name="1" org.eventb.core.label="inv2" org.eventb.core.predicate="userRoles ∈ AUTHORIZED_USERS ↔ ROLES"/>
+    <org.eventb.core.invariant name="2" org.eventb.core.label="inv3" org.eventb.core.predicate="pc ∈ PATIENTS ↔ CONSENTS"/>
+    <org.eventb.core.invariant name="3" org.eventb.core.label="inv4" org.eventb.core.predicate="isConsentExpired ∈ (PATIENTS × CONSENTS) ⇸ BOOL"/>
+    <org.eventb.core.invariant name="4" org.eventb.core.label="inv5" org.eventb.core.predicate="markAsDeleted ⊆ PATIENTS × CONSENTS"/>
+    <org.eventb.core.invariant name="5" org.eventb.core.label="inv6" org.eventb.core.predicate="markAsReceived ⊆ PATIENTS × CONSENTS"/>
+    <org.eventb.core.invariant name="6" org.eventb.core.label="inv7" org.eventb.core.predicate="consentRenewalState ∈ (PATIENTS × CONSENTS) ⇸ STATUSES"/>
+    <org.eventb.core.event name="7" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="Login">
+        <org.eventb.core.parameter name="'" org.eventb.core.identifier="s"/>
+        <org.eventb.core.parameter name="(" org.eventb.core.identifier="u"/>
+        <org.eventb.core.guard name=")" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ SESSIONS ∧ s ∉ dom(sessions)"/>
+        <org.eventb.core.guard name="*" org.eventb.core.label="grd2" org.eventb.core.predicate="u ∈ AUTHORIZED_USERS ∧ u ∉ ran(sessions)"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="sessions(s) ≔ u" org.eventb.core.label="act1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="8" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="CreateConsentRenewalRequest">
+        <org.eventb.core.parameter name="'" org.eventb.core.identifier="s"/>
+        <org.eventb.core.parameter name="(" org.eventb.core.identifier="p"/>
+        <org.eventb.core.parameter name=")" org.eventb.core.identifier="c"/>
+        <org.eventb.core.parameter name="*" org.eventb.core.identifier="expired"/>
+        <org.eventb.core.parameter name="+" org.eventb.core.identifier="withdrawn"/>
+        <org.eventb.core.guard name="," org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
+        <org.eventb.core.guard name="-" org.eventb.core.label="grd2" org.eventb.core.predicate="sessions(s) ∈ dom(userRoles)"/>
+        <org.eventb.core.guard name="." org.eventb.core.label="grd3" org.eventb.core.predicate="∃r·(r ∈ userRoles[{sessions(s)}] ∧ r = LegalStaff)"/>
+        <org.eventb.core.guard name="/" org.eventb.core.label="grd4" org.eventb.core.predicate="p ∈ PATIENTS ∧ c ∈ CONSENTS"/>
+        <org.eventb.core.guard name="0" org.eventb.core.label="grd5" org.eventb.core.predicate="(p ↦ c) ∈ pc"/>
+        <org.eventb.core.guard name="1" org.eventb.core.label="grd6" org.eventb.core.predicate="expired ∈ BOOL ∧ expired = TRUE"/>
+        <org.eventb.core.guard name="2" org.eventb.core.label="grd7" org.eventb.core.predicate="withdrawn ∈ BOOL ∧ withdrawn = FALSE"/>
+        <org.eventb.core.guard name="3" org.eventb.core.label="grd8" org.eventb.core.predicate="(p ↦ c) ∉ dom(consentRenewalState)"/>
+        <org.eventb.core.action name="4" org.eventb.core.assignment="consentRenewalState(p ↦ c) ≔ Void" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="5" org.eventb.core.assignment="isConsentExpired(p ↦ c)    ≔ TRUE" org.eventb.core.label="act2"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="9" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="NotifyPatient">
+        <org.eventb.core.parameter name="'" org.eventb.core.identifier="s"/>
+        <org.eventb.core.parameter name="(" org.eventb.core.identifier="p"/>
+        <org.eventb.core.parameter name=")" org.eventb.core.identifier="c"/>
+        <org.eventb.core.parameter name="*" org.eventb.core.identifier="status"/>
+        <org.eventb.core.guard name="+" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
+        <org.eventb.core.guard name="," org.eventb.core.label="grd2" org.eventb.core.predicate="sessions(s) ∈ dom(userRoles)"/>
+        <org.eventb.core.guard name="-" org.eventb.core.label="grd3" org.eventb.core.predicate="∃r·(r ∈ userRoles[{sessions(s)}] ∧ r = LegalStaff)"/>
+        <org.eventb.core.guard name="." org.eventb.core.label="grd4" org.eventb.core.predicate="p ∈ PATIENTS ∧ c ∈ CONSENTS"/>
+        <org.eventb.core.guard name="/" org.eventb.core.label="grd5" org.eventb.core.predicate="(p ↦ c) ∈ dom(consentRenewalState)"/>
+        <org.eventb.core.guard name="0" org.eventb.core.label="grd6" org.eventb.core.predicate="consentRenewalState(p ↦ c) = Void"/>
+        <org.eventb.core.guard name="1" org.eventb.core.label="grd7" org.eventb.core.predicate="(p ↦ c) ∉ markAsReceived"/>
+        <org.eventb.core.guard name="2" org.eventb.core.label="grd8" org.eventb.core.predicate="status ∈ STATUSES ∖ {Void}"/>
+        <org.eventb.core.action name="3" org.eventb.core.assignment="consentRenewalState(p ↦ c) ≔ status" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="4" org.eventb.core.assignment="markAsReceived ≔ markAsReceived ∪ {p ↦ c}" org.eventb.core.label="act2"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name=":" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="ExtendConsentExpiration">
+        <org.eventb.core.parameter name="'" org.eventb.core.identifier="s"/>
+        <org.eventb.core.parameter name="(" org.eventb.core.identifier="p"/>
+        <org.eventb.core.parameter name=")" org.eventb.core.identifier="c"/>
+        <org.eventb.core.guard name="*" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
+        <org.eventb.core.guard name="+" org.eventb.core.label="grd2" org.eventb.core.predicate="sessions(s) ∈ dom(userRoles)"/>
+        <org.eventb.core.guard name="," org.eventb.core.label="grd3" org.eventb.core.predicate="∃r·(r ∈ userRoles[{sessions(s)}] ∧ r = LegalStaff)"/>
+        <org.eventb.core.guard name="-" org.eventb.core.label="grd4" org.eventb.core.predicate="(p ↦ c) ∈ dom(consentRenewalState)"/>
+        <org.eventb.core.guard name="." org.eventb.core.label="grd5" org.eventb.core.predicate="consentRenewalState(p ↦ c) = Approved"/>
+        <org.eventb.core.guard name="/" org.eventb.core.label="grd6" org.eventb.core.predicate="(p ↦ c) ∈ markAsReceived"/>
+        <org.eventb.core.guard name="0" org.eventb.core.label="grd7" org.eventb.core.predicate="(p ↦ c) ∈ dom(isConsentExpired)"/>
+        <org.eventb.core.guard name="1" org.eventb.core.label="grd8" org.eventb.core.predicate="isConsentExpired(p ↦ c) = TRUE"/>
+        <org.eventb.core.action name="2" org.eventb.core.assignment="isConsentExpired(p ↦ c) ≔ FALSE" org.eventb.core.label="act1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name=";" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="DeletePatientData">
+        <org.eventb.core.parameter name="'" org.eventb.core.identifier="s"/>
+        <org.eventb.core.parameter name="(" org.eventb.core.identifier="p"/>
+        <org.eventb.core.parameter name=")" org.eventb.core.identifier="c"/>
+        <org.eventb.core.guard name="*" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
+        <org.eventb.core.guard name="+" org.eventb.core.label="grd2" org.eventb.core.predicate="sessions(s) ∈ dom(userRoles)"/>
+        <org.eventb.core.guard name="," org.eventb.core.label="grd3" org.eventb.core.predicate="∃r·(r ∈ userRoles[{sessions(s)}] ∧ r = LegalStaff)"/>
+        <org.eventb.core.guard name="-" org.eventb.core.label="grd4" org.eventb.core.predicate="(p ↦ c) ∈ dom(consentRenewalState)"/>
+        <org.eventb.core.guard name="." org.eventb.core.label="grd5" org.eventb.core.predicate="consentRenewalState(p ↦ c) = Rejected"/>
+        <org.eventb.core.guard name="/" org.eventb.core.label="grd6" org.eventb.core.predicate="(p ↦ c) ∈ markAsReceived"/>
+        <org.eventb.core.guard name="0" org.eventb.core.label="grd7" org.eventb.core.predicate="(p ↦ c) ∈ dom(isConsentExpired)"/>
+        <org.eventb.core.guard name="1" org.eventb.core.label="grd8" org.eventb.core.predicate="isConsentExpired(p ↦ c) = TRUE"/>
+        <org.eventb.core.guard name="2" org.eventb.core.label="grd9" org.eventb.core.predicate="(p ↦ c) ∉ markAsDeleted"/>
+        <org.eventb.core.action name="3" org.eventb.core.assignment="markAsDeleted ≔ markAsDeleted ∪ {p ↦ c}" org.eventb.core.label="act1"/>
+    </org.eventb.core.event>
+    <org.eventb.core.event name="=" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="Logout">
+        <org.eventb.core.parameter name="'" org.eventb.core.identifier="s"/>
+        <org.eventb.core.guard name="(" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="sessions ≔ {s} ⩤ sessions" org.eventb.core.label="act1"/>
+    </org.eventb.core.event>
+</org.eventb.core.machineFile>

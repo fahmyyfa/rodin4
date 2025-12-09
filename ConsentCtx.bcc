@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<org.eventb.core.scContextFile org.eventb.core.accurate="true" org.eventb.core.configuration="org.eventb.core.fwd">
+    <org.eventb.core.scAxiom name="'" org.eventb.core.label="axm1" org.eventb.core.predicate="NursingStaff∈ROLES∧Oncologist∈ROLES∧LabStaff∈ROLES∧LegalStaff∈ROLES∧LegalApprover∈ROLES" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.axiom#7" org.eventb.core.theorem="false"/>
+    <org.eventb.core.scAxiom name="(" org.eventb.core.label="axm2" org.eventb.core.predicate="Void∈STATUSES∧Approved∈STATUSES∧Rejected∈STATUSES" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.axiom#8" org.eventb.core.theorem="false"/>
+    <org.eventb.core.scConstant name="NursingStaff" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.constant#\/" org.eventb.core.type="ROLES"/>
+    <org.eventb.core.scConstant name="Approved" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.constant#5" org.eventb.core.type="STATUSES"/>
+    <org.eventb.core.scCarrierSet name="FIELDS" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.carrierSet#+" org.eventb.core.type="ℙ(FIELDS)"/>
+    <org.eventb.core.scCarrierSet name="AUTHORIZED_USERS" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.carrierSet#)" org.eventb.core.type="ℙ(AUTHORIZED_USERS)"/>
+    <org.eventb.core.scCarrierSet name="ROLES" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.carrierSet#*" org.eventb.core.type="ℙ(ROLES)"/>
+    <org.eventb.core.scCarrierSet name="QUERIES" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.carrierSet#." org.eventb.core.type="ℙ(QUERIES)"/>
+    <org.eventb.core.scCarrierSet name="SESSIONS" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.carrierSet#(" org.eventb.core.type="ℙ(SESSIONS)"/>
+    <org.eventb.core.scConstant name="LegalApprover" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.constant#3" org.eventb.core.type="ROLES"/>
+    <org.eventb.core.scConstant name="LabStaff" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.constant#1" org.eventb.core.type="ROLES"/>
+    <org.eventb.core.scCarrierSet name="STATUSES" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.carrierSet#," org.eventb.core.type="ℙ(STATUSES)"/>
+    <org.eventb.core.scConstant name="Void" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.constant#4" org.eventb.core.type="STATUSES"/>
+    <org.eventb.core.scCarrierSet name="PATIENTS" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.carrierSet#'" org.eventb.core.type="ℙ(PATIENTS)"/>
+    <org.eventb.core.scConstant name="Rejected" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.constant#6" org.eventb.core.type="STATUSES"/>
+    <org.eventb.core.scCarrierSet name="CONSENTS" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.carrierSet#-" org.eventb.core.type="ℙ(CONSENTS)"/>
+    <org.eventb.core.scConstant name="LegalStaff" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.constant#2" org.eventb.core.type="ROLES"/>
+    <org.eventb.core.scConstant name="Oncologist" org.eventb.core.source="/GDPR/ConsentCtx.buc|org.eventb.core.contextFile#ConsentCtx|org.eventb.core.constant#0" org.eventb.core.type="ROLES"/>
+</org.eventb.core.scContextFile>
