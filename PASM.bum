@@ -1,71 +1,72 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<org.eventb.core.machineFile org.eventb.core.configuration="org.eventb.core.fwd" version="5">
-    <org.eventb.core.event name="'" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="INITIALISATION">
-        <org.eventb.core.action name="'" org.eventb.core.assignment="sessions ≔ ∅" org.eventb.core.label="act1"/>
-        <org.eventb.core.action name="(" org.eventb.core.assignment="pc ≔ ∅" org.eventb.core.label="act2"/>
-        <org.eventb.core.action name=")" org.eventb.core.assignment="portableState ≔ ∅" org.eventb.core.label="act3"/>
-        <org.eventb.core.action name="*" org.eventb.core.assignment="userRoles :∈ AUTHORIZED_USERS ↔ ROLES" org.eventb.core.label="act4"/>
-    </org.eventb.core.event>
+<org.eventb.core.machineFile org.eventb.core.configuration="org.eventb.core.fwd" org.eventb.core.generated="false" version="5">
     <org.eventb.core.seesContext name="(" org.eventb.core.target="ConsentCtx"/>
-    <org.eventb.core.variable name=")" org.eventb.core.identifier="sessions"/>
-    <org.eventb.core.variable name="*" org.eventb.core.identifier="userRoles"/>
-    <org.eventb.core.variable name="+" org.eventb.core.identifier="pc"/>
-    <org.eventb.core.variable name="," org.eventb.core.identifier="portableState"/>
-    <org.eventb.core.invariant name="-" org.eventb.core.label="inv1" org.eventb.core.predicate="sessions ∈ SESSIONS ⇸ AUTHORIZED_USERS"/>
-    <org.eventb.core.invariant name="." org.eventb.core.label="inv2" org.eventb.core.predicate="userRoles ∈ AUTHORIZED_USERS ↔ ROLES"/>
-    <org.eventb.core.invariant name="/" org.eventb.core.label="inv3" org.eventb.core.predicate="pc ∈ PATIENTS ↔ CONSENTS"/>
-    <org.eventb.core.invariant name="0" org.eventb.core.label="inv4" org.eventb.core.predicate="portableState ∈ (PATIENTS × CONSENTS) ⇸ STATUSES"/>
-    <org.eventb.core.event name="1" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="Login">
-        <org.eventb.core.parameter name="'" org.eventb.core.identifier="s"/>
-        <org.eventb.core.parameter name="(" org.eventb.core.identifier="u"/>
-        <org.eventb.core.guard name=")" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ SESSIONS ∧ s ∉ dom(sessions)"/>
-        <org.eventb.core.guard name="*" org.eventb.core.label="grd2" org.eventb.core.predicate="u ∈ AUTHORIZED_USERS ∧ u ∉ ran(sessions)"/>
-        <org.eventb.core.action name="+" org.eventb.core.assignment="sessions(s) ≔ u" org.eventb.core.label="act1"/>
+    <org.eventb.core.event name="'" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.generated="false" org.eventb.core.label="INITIALISATION">
+        <org.eventb.core.action name="'" org.eventb.core.assignment="sessions ≔ ∅" org.eventb.core.generated="false" org.eventb.core.label="act1"/>
+        <org.eventb.core.action name="(" org.eventb.core.assignment="pc ≔ ∅" org.eventb.core.generated="false" org.eventb.core.label="act2"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="portableState ≔ ∅" org.eventb.core.generated="false" org.eventb.core.label="act3"/>
+        <org.eventb.core.action name="*" org.eventb.core.assignment="userRoles :∈ AUTHORIZED_USERS ↔ ROLES" org.eventb.core.generated="false" org.eventb.core.label="act4"/>
     </org.eventb.core.event>
-    <org.eventb.core.event name="2" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="CreatePortable">
-        <org.eventb.core.parameter name="'" org.eventb.core.identifier="s"/>
-        <org.eventb.core.parameter name="(" org.eventb.core.identifier="p"/>
-        <org.eventb.core.parameter name=")" org.eventb.core.identifier="c"/>
-        <org.eventb.core.guard name="*" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
-        <org.eventb.core.guard name="+" org.eventb.core.label="grd2" org.eventb.core.predicate="sessions(s) ∈ dom(userRoles)"/>
-        <org.eventb.core.guard name="," org.eventb.core.label="grd3" org.eventb.core.predicate="∃r·(r ∈ userRoles[{sessions(s)}] ∧ r = LegalStaff)"/>
-        <org.eventb.core.guard name="-" org.eventb.core.label="grd4" org.eventb.core.predicate="p ∈ PATIENTS"/>
-        <org.eventb.core.guard name="." org.eventb.core.label="grd5" org.eventb.core.predicate="c ∈ CONSENTS"/>
-        <org.eventb.core.guard name="/" org.eventb.core.label="grd6" org.eventb.core.predicate="(p ↦ c) ∈ pc"/>
-        <org.eventb.core.guard name="0" org.eventb.core.label="grd7" org.eventb.core.predicate="(p ↦ c) ∉ dom(portableState)"/>
-        <org.eventb.core.action name="1" org.eventb.core.assignment="portableState(p ↦ c) ≔ Void" org.eventb.core.label="act1"/>
+    <org.eventb.core.variable name=")" org.eventb.core.generated="false" org.eventb.core.identifier="sessions"/>
+    <org.eventb.core.variable name="*" org.eventb.core.generated="false" org.eventb.core.identifier="userRoles"/>
+    <org.eventb.core.variable name="+" org.eventb.core.generated="false" org.eventb.core.identifier="pc"/>
+    <org.eventb.core.variable name="," org.eventb.core.generated="false" org.eventb.core.identifier="portableState"/>
+    <org.eventb.core.invariant name="-" org.eventb.core.generated="false" org.eventb.core.label="inv1" org.eventb.core.predicate="sessions ∈ SESSIONS ⇸ AUTHORIZED_USERS"/>
+    <org.eventb.core.invariant name="." org.eventb.core.generated="false" org.eventb.core.label="inv2" org.eventb.core.predicate="userRoles ∈ AUTHORIZED_USERS ↔ ROLES"/>
+    <org.eventb.core.invariant name="/" org.eventb.core.generated="false" org.eventb.core.label="inv3" org.eventb.core.predicate="pc ∈ PATIENTS ↔ CONSENTS"/>
+    <org.eventb.core.invariant name="0" org.eventb.core.generated="false" org.eventb.core.label="inv4" org.eventb.core.predicate="portableState ∈ (PATIENTS × CONSENTS) ⇸ STATUSES"/>
+    <org.eventb.core.event name="1" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.generated="false" org.eventb.core.label="Login">
+        <org.eventb.core.parameter name="'" org.eventb.core.generated="false" org.eventb.core.identifier="s"/>
+        <org.eventb.core.parameter name="(" org.eventb.core.generated="false" org.eventb.core.identifier="u"/>
+        <org.eventb.core.guard name=")" org.eventb.core.generated="false" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ SESSIONS ∧ s ∉ dom(sessions)"/>
+        <org.eventb.core.guard name="*" org.eventb.core.generated="false" org.eventb.core.label="grd2" org.eventb.core.predicate="u ∈ AUTHORIZED_USERS ∧ u ∉ ran(sessions)"/>
+        <org.eventb.core.action name="+" org.eventb.core.assignment="sessions(s) ≔ u" org.eventb.core.generated="false" org.eventb.core.label="act1"/>
     </org.eventb.core.event>
-    <org.eventb.core.event name="3" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="ApprovePortable">
-        <org.eventb.core.parameter name="'" org.eventb.core.identifier="s"/>
-        <org.eventb.core.parameter name="(" org.eventb.core.identifier="p"/>
-        <org.eventb.core.parameter name=")" org.eventb.core.identifier="c"/>
-        <org.eventb.core.parameter name="*" org.eventb.core.identifier="canPortable"/>
-        <org.eventb.core.guard name="+" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
-        <org.eventb.core.guard name="," org.eventb.core.label="grd2" org.eventb.core.predicate="sessions(s) ∈ dom(userRoles)"/>
-        <org.eventb.core.guard name="-" org.eventb.core.label="grd3" org.eventb.core.predicate="∃r·(r ∈ userRoles[{sessions(s)}] ∧ r = LegalApprover)"/>
-        <org.eventb.core.guard name="." org.eventb.core.label="grd4" org.eventb.core.predicate="p ∈ PATIENTS ∧ c ∈ CONSENTS"/>
-        <org.eventb.core.guard name="/" org.eventb.core.label="grd5" org.eventb.core.predicate="(p ↦ c) ∈ dom(portableState)"/>
-        <org.eventb.core.guard name="0" org.eventb.core.label="grd6" org.eventb.core.predicate="portableState(p ↦ c) = Void"/>
-        <org.eventb.core.guard name="1" org.eventb.core.label="grd7" org.eventb.core.predicate="canPortable ∈ BOOL ∧ canPortable = TRUE"/>
-        <org.eventb.core.action name="2" org.eventb.core.assignment="portableState(p ↦ c) ≔ Approved" org.eventb.core.label="act1"/>
+    <org.eventb.core.event name="2" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.generated="false" org.eventb.core.label="CreatePortable">
+        <org.eventb.core.parameter name="'" org.eventb.core.generated="false" org.eventb.core.identifier="s"/>
+        <org.eventb.core.parameter name="(" org.eventb.core.generated="false" org.eventb.core.identifier="p"/>
+        <org.eventb.core.parameter name=")" org.eventb.core.generated="false" org.eventb.core.identifier="c"/>
+        <org.eventb.core.guard name="*" org.eventb.core.generated="false" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
+        <org.eventb.core.guard name="+" org.eventb.core.generated="false" org.eventb.core.label="grd2" org.eventb.core.predicate="sessions(s) ∈ dom(userRoles)"/>
+        <org.eventb.core.guard name="," org.eventb.core.generated="false" org.eventb.core.label="grd3" org.eventb.core.predicate="∃r·(r ∈ userRoles[{sessions(s)}] ∧ r = LegalStaff)"/>
+        <org.eventb.core.guard name="-" org.eventb.core.generated="false" org.eventb.core.label="grd4" org.eventb.core.predicate="p ∈ PATIENTS"/>
+        <org.eventb.core.guard name="." org.eventb.core.generated="false" org.eventb.core.label="grd5" org.eventb.core.predicate="c ∈ CONSENTS"/>
+        <org.eventb.core.guard name="/" org.eventb.core.generated="false" org.eventb.core.label="grd6" org.eventb.core.predicate="(p ↦ c) ∈ pc"/>
+        <org.eventb.core.guard name="0" org.eventb.core.generated="false" org.eventb.core.label="grd7" org.eventb.core.predicate="(p ↦ c) ∉ dom(portableState)"/>
+        <org.eventb.core.action name="1" org.eventb.core.assignment="portableState(p ↦ c) ≔ Void" org.eventb.core.generated="false" org.eventb.core.label="act1"/>
     </org.eventb.core.event>
-    <org.eventb.core.event name="4" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="RejectPortable">
-        <org.eventb.core.parameter name="'" org.eventb.core.identifier="s"/>
-        <org.eventb.core.parameter name="(" org.eventb.core.identifier="p"/>
-        <org.eventb.core.parameter name=")" org.eventb.core.identifier="c"/>
-        <org.eventb.core.parameter name="*" org.eventb.core.identifier="canPortable"/>
-        <org.eventb.core.guard name="+" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
-        <org.eventb.core.guard name="," org.eventb.core.label="grd2" org.eventb.core.predicate="sessions(s) ∈ dom(userRoles)"/>
-        <org.eventb.core.guard name="-" org.eventb.core.label="grd3" org.eventb.core.predicate="∃r·(r ∈ userRoles[{sessions(s)}] ∧ r = LegalApprover)"/>
-        <org.eventb.core.guard name="." org.eventb.core.label="grd4" org.eventb.core.predicate="p ∈ PATIENTS ∧ c ∈ CONSENTS"/>
-        <org.eventb.core.guard name="/" org.eventb.core.label="grd5" org.eventb.core.predicate="(p ↦ c) ∈ dom(portableState)"/>
-        <org.eventb.core.guard name="0" org.eventb.core.label="grd6" org.eventb.core.predicate="portableState(p ↦ c) = Void"/>
-        <org.eventb.core.guard name="1" org.eventb.core.label="grd7" org.eventb.core.predicate="canPortable ∈ BOOL ∧ canPortable = FALSE"/>
-        <org.eventb.core.action name="2" org.eventb.core.assignment="portableState(p ↦ c) ≔ Rejected" org.eventb.core.label="act1"/>
+    <org.eventb.core.event name="3" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.generated="false" org.eventb.core.label="ApprovePortable">
+        <org.eventb.core.parameter name="'" org.eventb.core.generated="false" org.eventb.core.identifier="s"/>
+        <org.eventb.core.parameter name="(" org.eventb.core.generated="false" org.eventb.core.identifier="p"/>
+        <org.eventb.core.parameter name=")" org.eventb.core.generated="false" org.eventb.core.identifier="c"/>
+        <org.eventb.core.parameter name="*" org.eventb.core.generated="false" org.eventb.core.identifier="canPortable"/>
+        <org.eventb.core.guard name="+" org.eventb.core.generated="false" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
+        <org.eventb.core.guard name="," org.eventb.core.generated="false" org.eventb.core.label="grd2" org.eventb.core.predicate="sessions(s) ∈ dom(userRoles)"/>
+        <org.eventb.core.guard name="-" org.eventb.core.generated="false" org.eventb.core.label="grd3" org.eventb.core.predicate="∃r·(r ∈ userRoles[{sessions(s)}] ∧ r = LegalApprover)"/>
+        <org.eventb.core.guard name="." org.eventb.core.generated="false" org.eventb.core.label="grd4" org.eventb.core.predicate="p ∈ PATIENTS ∧ c ∈ CONSENTS"/>
+        <org.eventb.core.guard name="/" org.eventb.core.generated="false" org.eventb.core.label="grd5" org.eventb.core.predicate="(p ↦ c) ∈ dom(portableState)"/>
+        <org.eventb.core.guard name="0" org.eventb.core.generated="false" org.eventb.core.label="grd6" org.eventb.core.predicate="portableState(p ↦ c) = Void"/>
+        <org.eventb.core.guard name="1" org.eventb.core.generated="false" org.eventb.core.label="grd7" org.eventb.core.predicate="canPortable ∈ BOOL ∧ canPortable = TRUE"/>
+        <org.eventb.core.action name="2" org.eventb.core.assignment="portableState(p ↦ c) ≔ Approved" org.eventb.core.generated="false" org.eventb.core.label="act1"/>
     </org.eventb.core.event>
-    <org.eventb.core.event name="5" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.label="Logout">
-        <org.eventb.core.parameter name="'" org.eventb.core.identifier="s"/>
-        <org.eventb.core.guard name="(" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
-        <org.eventb.core.action name=")" org.eventb.core.assignment="sessions ≔ {s} ⩤ sessions" org.eventb.core.label="act1"/>
+    <org.eventb.core.event name="4" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.generated="false" org.eventb.core.label="RejectPortable">
+        <org.eventb.core.parameter name="'" org.eventb.core.generated="false" org.eventb.core.identifier="s"/>
+        <org.eventb.core.parameter name="(" org.eventb.core.generated="false" org.eventb.core.identifier="p"/>
+        <org.eventb.core.parameter name=")" org.eventb.core.generated="false" org.eventb.core.identifier="c"/>
+        <org.eventb.core.parameter name="*" org.eventb.core.generated="false" org.eventb.core.identifier="canPortable"/>
+        <org.eventb.core.guard name="+" org.eventb.core.generated="false" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
+        <org.eventb.core.guard name="," org.eventb.core.generated="false" org.eventb.core.label="grd2" org.eventb.core.predicate="sessions(s) ∈ dom(userRoles)"/>
+        <org.eventb.core.guard name="-" org.eventb.core.generated="false" org.eventb.core.label="grd3" org.eventb.core.predicate="∃r·(r ∈ userRoles[{sessions(s)}] ∧ r = LegalApprover)"/>
+        <org.eventb.core.guard name="." org.eventb.core.generated="false" org.eventb.core.label="grd4" org.eventb.core.predicate="p ∈ PATIENTS ∧ c ∈ CONSENTS"/>
+        <org.eventb.core.guard name="/" org.eventb.core.generated="false" org.eventb.core.label="grd5" org.eventb.core.predicate="(p ↦ c) ∈ dom(portableState)"/>
+        <org.eventb.core.guard name="0" org.eventb.core.generated="false" org.eventb.core.label="grd6" org.eventb.core.predicate="portableState(p ↦ c) = Void"/>
+        <org.eventb.core.guard name="1" org.eventb.core.generated="false" org.eventb.core.label="grd7" org.eventb.core.predicate="canPortable ∈ BOOL ∧ canPortable = FALSE"/>
+        <org.eventb.core.action name="2" org.eventb.core.assignment="portableState(p ↦ c) ≔ Rejected" org.eventb.core.generated="false" org.eventb.core.label="act1"/>
     </org.eventb.core.event>
+    <org.eventb.core.event name="5" org.eventb.core.convergence="0" org.eventb.core.extended="false" org.eventb.core.generated="false" org.eventb.core.label="Logout">
+        <org.eventb.core.parameter name="'" org.eventb.core.generated="false" org.eventb.core.identifier="s"/>
+        <org.eventb.core.guard name="(" org.eventb.core.generated="false" org.eventb.core.label="grd1" org.eventb.core.predicate="s ∈ dom(sessions)"/>
+        <org.eventb.core.action name=")" org.eventb.core.assignment="sessions ≔ {s} ⩤ sessions" org.eventb.core.generated="false" org.eventb.core.label="act1"/>
+    </org.eventb.core.event>
+    <ac.soton.eventb.emf.core.extension.persistence.serialisedExtension ac.soton.eventb.emf.core.extension.persistence.eClassifier="Statemachine" ac.soton.eventb.emf.core.extension.persistence.ePackageURI="http://soton.ac.uk/models/eventb/statemachines/2014" ac.soton.eventb.emf.core.extension.persistence.extensionId="ac.soton.eventb.statemachines._hPuXINTnEfC0ubBvDBU5IQ" ac.soton.eventb.emf.core.extension.persistence.serialised="&lt;statemachines:Statemachine xmi:version=&quot;2.0&quot; xmlns:xmi=&quot;http://www.omg.org/XMI&quot; xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot; xmlns:statemachines=&quot;http://soton.ac.uk/models/eventb/statemachines/2014&quot; name=&quot;PortableSM&quot; extensionId=&quot;ac.soton.eventb.statemachines._hPuXINTnEfC0ubBvDBU5IQ&quot; selfName=&quot;&quot;&gt;&#13;&#10;  &lt;annotations source=&quot;http:///org/eventb/core/RodinInternalAnnotations&quot;&gt;&#13;&#10;    &lt;details key=&quot;name&quot; value=&quot;_hcH0YNTnEfC0ubBvDBU5IQ&quot;/&gt;&#13;&#10;  &lt;/annotations&gt;&#13;&#10;  &lt;nodes xsi:type=&quot;statemachines:State&quot; name=&quot;LoggedOut&quot; incoming=&quot;platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._IpcJMNV8EfC7S9mWELaX4g platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._LB6ccNV8EfC7S9mWELaX4g platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._N50dsNV8EfC7S9mWELaX4g platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._R3WDMNV8EfC7S9mWELaX4g&quot; outgoing=&quot;platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._41TiENV7EfC7S9mWELaX4g&quot;/&gt;&#13;&#10;  &lt;nodes xsi:type=&quot;statemachines:State&quot; name=&quot;LoggedIn&quot; incoming=&quot;platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._41TiENV7EfC7S9mWELaX4g&quot; outgoing=&quot;platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._8L9U0NV7EfC7S9mWELaX4g platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._R3WDMNV8EfC7S9mWELaX4g&quot;/&gt;&#13;&#10;  &lt;nodes xsi:type=&quot;statemachines:State&quot; name=&quot;PortableCreated&quot; incoming=&quot;platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._8L9U0NV7EfC7S9mWELaX4g&quot; outgoing=&quot;platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._-rvxANV7EfC7S9mWELaX4g platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._Bl5N8NV8EfC7S9mWELaX4g platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._N50dsNV8EfC7S9mWELaX4g&quot;/&gt;&#13;&#10;  &lt;nodes xsi:type=&quot;statemachines:State&quot; name=&quot;PortableApproved&quot; incoming=&quot;platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._-rvxANV7EfC7S9mWELaX4g&quot; outgoing=&quot;platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._LB6ccNV8EfC7S9mWELaX4g&quot;/&gt;&#13;&#10;  &lt;nodes xsi:type=&quot;statemachines:State&quot; name=&quot;PortableRejected&quot; incoming=&quot;platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._Bl5N8NV8EfC7S9mWELaX4g&quot; outgoing=&quot;platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::PASM.PortableSM._IpcJMNV8EfC7S9mWELaX4g&quot;/&gt;&#13;&#10;  &lt;transitions internalId=&quot;_41TiENV7EfC7S9mWELaX4g&quot; elaborates=&quot;platform:/resource/GDPR/PASM.bum#http://emf.eventb.org/models/core/machine/2014::Event::PASM.Login&quot; target=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.LoggedIn&quot; source=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.LoggedOut&quot;/&gt;&#13;&#10;  &lt;transitions internalId=&quot;_8L9U0NV7EfC7S9mWELaX4g&quot; elaborates=&quot;platform:/resource/GDPR/PASM.bum#http://emf.eventb.org/models/core/machine/2014::Event::PASM.CreatePortable&quot; target=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.PortableCreated&quot; source=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.LoggedIn&quot;/&gt;&#13;&#10;  &lt;transitions internalId=&quot;_-rvxANV7EfC7S9mWELaX4g&quot; elaborates=&quot;platform:/resource/GDPR/PASM.bum#http://emf.eventb.org/models/core/machine/2014::Event::PASM.ApprovePortable&quot; target=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.PortableApproved&quot; source=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.PortableCreated&quot;/&gt;&#13;&#10;  &lt;transitions internalId=&quot;_Bl5N8NV8EfC7S9mWELaX4g&quot; elaborates=&quot;platform:/resource/GDPR/PASM.bum#http://emf.eventb.org/models/core/machine/2014::Event::PASM.RejectPortable&quot; target=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.PortableRejected&quot; source=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.PortableCreated&quot;/&gt;&#13;&#10;  &lt;transitions internalId=&quot;_IpcJMNV8EfC7S9mWELaX4g&quot; elaborates=&quot;platform:/resource/GDPR/PASM.bum#http://emf.eventb.org/models/core/machine/2014::Event::PASM.Logout&quot; target=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.LoggedOut&quot; source=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.PortableRejected&quot;/&gt;&#13;&#10;  &lt;transitions internalId=&quot;_LB6ccNV8EfC7S9mWELaX4g&quot; elaborates=&quot;platform:/resource/GDPR/PASM.bum#http://emf.eventb.org/models/core/machine/2014::Event::PASM.Logout&quot; target=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.LoggedOut&quot; source=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.PortableApproved&quot;/&gt;&#13;&#10;  &lt;transitions internalId=&quot;_N50dsNV8EfC7S9mWELaX4g&quot; elaborates=&quot;platform:/resource/GDPR/PASM.bum#http://emf.eventb.org/models/core/machine/2014::Event::PASM.Logout&quot; target=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.LoggedOut&quot; source=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.PortableCreated&quot;/&gt;&#13;&#10;  &lt;transitions internalId=&quot;_R3WDMNV8EfC7S9mWELaX4g&quot; elaborates=&quot;platform:/resource/GDPR/PASM.bum#http://emf.eventb.org/models/core/machine/2014::Event::PASM.Logout&quot; target=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.LoggedOut&quot; source=&quot;statemachines:State platform:/resource/GDPR/PASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::PASM.PortableSM.LoggedIn&quot;/&gt;&#13;&#10;&lt;/statemachines:Statemachine&gt;&#13;&#10;" name="_hcH0YNTnEfC0ubBvDBU5IQ" org.eventb.core.generated="false"/>
 </org.eventb.core.machineFile>

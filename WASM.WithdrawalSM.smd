@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:statemachines="http://soton.ac.uk/models/eventb/statemachines/2014" xmi:id="_maCvYNV1EfCDRbm2IZxn8g" type="Statemachines" measurementUnit="Pixel">
+  <children xmi:type="notation:Node" xmi:id="_nDbqoNV1EfCDRbm2IZxn8g" type="2008">
+    <children xmi:type="notation:DecorationNode" xmi:id="_nDdf0NV1EfCDRbm2IZxn8g" type="5009"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_nDeG4NV1EfCDRbm2IZxn8g" type="7012">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_nDeG4dV1EfCDRbm2IZxn8g"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_nDeG4tV1EfCDRbm2IZxn8g"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_nDeG49V1EfCDRbm2IZxn8g" type="7013">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_nDeG5NV1EfCDRbm2IZxn8g"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_nDeG5dV1EfCDRbm2IZxn8g"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_nDbqodV1EfCDRbm2IZxn8g"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_nDbqotV1EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:State" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::WASM.WithdrawalSM.LoggedOut"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nDbqo9V1EfCDRbm2IZxn8g" x="128" y="141"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_nxNWoNV1EfCDRbm2IZxn8g" type="2008">
+    <children xmi:type="notation:DecorationNode" xmi:id="_nxNWpNV1EfCDRbm2IZxn8g" type="5009"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_nxNWpdV1EfCDRbm2IZxn8g" type="7012">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_nxNWptV1EfCDRbm2IZxn8g"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_nxNWp9V1EfCDRbm2IZxn8g"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_nxNWqNV1EfCDRbm2IZxn8g" type="7013">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_nxNWqdV1EfCDRbm2IZxn8g"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_nxNWqtV1EfCDRbm2IZxn8g"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_nxNWodV1EfCDRbm2IZxn8g"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_nxNWotV1EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:State" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::WASM.WithdrawalSM.LoggedIn"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nxNWo9V1EfCDRbm2IZxn8g" x="131" y="246"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_ooC4ANV1EfCDRbm2IZxn8g" type="2008">
+    <children xmi:type="notation:DecorationNode" xmi:id="_ooDfENV1EfCDRbm2IZxn8g" type="5009"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_ooDfEdV1EfCDRbm2IZxn8g" type="7012">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_ooDfEtV1EfCDRbm2IZxn8g"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_ooDfE9V1EfCDRbm2IZxn8g"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_ooDfFNV1EfCDRbm2IZxn8g" type="7013">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_ooDfFdV1EfCDRbm2IZxn8g"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_ooDfFtV1EfCDRbm2IZxn8g"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_ooC4AdV1EfCDRbm2IZxn8g"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_ooC4AtV1EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:State" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::WASM.WithdrawalSM.WithdrawalCreated"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ooC4A9V1EfCDRbm2IZxn8g" x="133" y="358"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_pW13sNV1EfCDRbm2IZxn8g" type="2008">
+    <children xmi:type="notation:DecorationNode" xmi:id="_pW13tNV1EfCDRbm2IZxn8g" type="5009"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_pW13tdV1EfCDRbm2IZxn8g" type="7012">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_pW13ttV1EfCDRbm2IZxn8g"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_pW13t9V1EfCDRbm2IZxn8g"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_pW4T8NV1EfCDRbm2IZxn8g" type="7013">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_pW4T8dV1EfCDRbm2IZxn8g"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_pW4T8tV1EfCDRbm2IZxn8g"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_pW13sdV1EfCDRbm2IZxn8g"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_pW13stV1EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:State" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::WASM.WithdrawalSM.WithdrawalApproved"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pW13s9V1EfCDRbm2IZxn8g" x="18" y="486"/>
+  </children>
+  <children xmi:type="notation:Node" xmi:id="_qIIxwNV1EfCDRbm2IZxn8g" type="2008">
+    <children xmi:type="notation:DecorationNode" xmi:id="_qIJY0NV1EfCDRbm2IZxn8g" type="5009"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_qIJY0dV1EfCDRbm2IZxn8g" type="7012">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_qIJY0tV1EfCDRbm2IZxn8g"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_qIJY09V1EfCDRbm2IZxn8g"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_qIJY1NV1EfCDRbm2IZxn8g" type="7013">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_qIJY1dV1EfCDRbm2IZxn8g"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_qIJY1tV1EfCDRbm2IZxn8g"/>
+    </children>
+    <styles xmi:type="notation:DescriptionStyle" xmi:id="_qIIxwdV1EfCDRbm2IZxn8g"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_qIIxwtV1EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:State" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::State::WASM.WithdrawalSM.WithdrawalRejected"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qIIxw9V1EfCDRbm2IZxn8g" x="228" y="486"/>
+  </children>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_maCvYdV1EfCDRbm2IZxn8g"/>
+  <element xmi:type="statemachines:Statemachine" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Statemachine::WASM.WithdrawalSM"/>
+  <edges xmi:type="notation:Edge" xmi:id="_uKLD0NV1EfCDRbm2IZxn8g" type="4001" source="_nDbqoNV1EfCDRbm2IZxn8g" target="_nxNWoNV1EfCDRbm2IZxn8g">
+    <children xmi:type="notation:DecorationNode" xmi:id="_uKMR8NV1EfCDRbm2IZxn8g" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_uKNgENV1EfCDRbm2IZxn8g" x="-8" y="-8"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_uKLq4NV1EfCDRbm2IZxn8g" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_uKLq4dV1EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:Transition" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::WASM.WithdrawalSM._uKTmsNV1EfCDRbm2IZxn8g"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_uKLq4tV1EfCDRbm2IZxn8g" points="[-4, 22, -1, -83]$[-40, 111, -37, 6]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_x3N9UNV1EfCDRbm2IZxn8g" type="4001" source="_nxNWoNV1EfCDRbm2IZxn8g" target="_ooC4ANV1EfCDRbm2IZxn8g">
+    <children xmi:type="notation:DecorationNode" xmi:id="_x3N9VNV1EfCDRbm2IZxn8g" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_x3N9VdV1EfCDRbm2IZxn8g" x="-8" y="-8"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_x3N9UdV1EfCDRbm2IZxn8g" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_x3N9UtV1EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:Transition" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::WASM.WithdrawalSM._x3QZkNV1EfCDRbm2IZxn8g"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_x3N9U9V1EfCDRbm2IZxn8g" points="[1, 10, -37, -90]$[-31, 93, -69, -7]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_x3SOwNV1EfCDRbm2IZxn8g" id="(0.44594594594594594,0.7727272727272727)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_0ot0kNV1EfCDRbm2IZxn8g" type="4001" source="_ooC4ANV1EfCDRbm2IZxn8g" target="_pW13sNV1EfCDRbm2IZxn8g">
+    <children xmi:type="notation:DecorationNode" xmi:id="_0ot0lNV1EfCDRbm2IZxn8g" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_0ot0ldV1EfCDRbm2IZxn8g" x="-8" y="-8"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_0ot0kdV1EfCDRbm2IZxn8g" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_0ot0ktV1EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:Transition" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::WASM.WithdrawalSM._0ot0ltV1EfCDRbm2IZxn8g"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_0ot0k9V1EfCDRbm2IZxn8g" points="[6, 22, 0, -89]$[5, 105, -1, -6]"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_0ot0l9V1EfCDRbm2IZxn8g" id="(0.4934210526315789,0.13636363636363635)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_-g6owNV1EfCDRbm2IZxn8g" type="4001" source="_ooC4ANV1EfCDRbm2IZxn8g" target="_qIIxwNV1EfCDRbm2IZxn8g">
+    <children xmi:type="notation:DecorationNode" xmi:id="_-g8d8NV1EfCDRbm2IZxn8g" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_-g8d8dV1EfCDRbm2IZxn8g" x="-8" y="-8"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_-g6owdV1EfCDRbm2IZxn8g" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_-g6owtV1EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:Transition" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::WASM.WithdrawalSM._-g9sENV1EfCDRbm2IZxn8g"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_-g6ow9V1EfCDRbm2IZxn8g" points="[17, 22, -73, -89]$[87, 106, -3, -5]"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-g-TINV1EfCDRbm2IZxn8g" id="(0.4444444444444444,0.11363636363636363)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_Bp1hgNV2EfCDRbm2IZxn8g" type="4001" source="_qIIxwNV1EfCDRbm2IZxn8g" target="_nDbqoNV1EfCDRbm2IZxn8g">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Bp2IkNV2EfCDRbm2IZxn8g" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Bp2IkdV2EfCDRbm2IZxn8g" x="-8" y="-8"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_Bp1hgdV2EfCDRbm2IZxn8g" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Bp1hgtV2EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:Transition" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::WASM.WithdrawalSM._Bp2voNV2EfCDRbm2IZxn8g"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Bp1hg9V2EfCDRbm2IZxn8g" points="[-9, -19, 146, 325]$[-9, -342, 146, 2]$[-140, -342, 15, 2]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Bp3WsNV2EfCDRbm2IZxn8g" id="(0.875,0.4318181818181818)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Bp3WsdV2EfCDRbm2IZxn8g" id="(0.8255813953488372,0.45454545454545453)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_EK9acNV2EfCDRbm2IZxn8g" type="4001" source="_pW13sNV1EfCDRbm2IZxn8g" target="_nDbqoNV1EfCDRbm2IZxn8g">
+    <children xmi:type="notation:DecorationNode" xmi:id="_EK9adNV2EfCDRbm2IZxn8g" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_EK9addV2EfCDRbm2IZxn8g" x="-8" y="-8"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_EK9acdV2EfCDRbm2IZxn8g" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_EK9actV2EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:Transition" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::WASM.WithdrawalSM._EK-BgNV2EfCDRbm2IZxn8g"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_EK9ac9V2EfCDRbm2IZxn8g" points="[1, -6, -107, 321]$[1, -329, -107, -2]$[90, -329, -18, -2]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_EK-okNV2EfCDRbm2IZxn8g" id="(0.13157894736842105,0.13636363636363635)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_EK-okdV2EfCDRbm2IZxn8g" id="(0.20930232558139536,0.5454545454545454)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_G6PrMNV2EfCDRbm2IZxn8g" type="4001" source="_ooC4ANV1EfCDRbm2IZxn8g" target="_nDbqoNV1EfCDRbm2IZxn8g">
+    <children xmi:type="notation:DecorationNode" xmi:id="_G6PrNNV2EfCDRbm2IZxn8g" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_G6PrNdV2EfCDRbm2IZxn8g" x="-8" y="-8"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_G6PrMdV2EfCDRbm2IZxn8g" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_G6PrMtV2EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:Transition" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::WASM.WithdrawalSM._G6Q5UNV2EfCDRbm2IZxn8g"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_G6PrM9V2EfCDRbm2IZxn8g" points="[-4, -14, 48, 194]$[-4, -209, 48, -1]$[-41, -209, 11, -1]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G6Q5UdV2EfCDRbm2IZxn8g" id="(0.8840579710144928,0.3181818181818182)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G6Q5UtV2EfCDRbm2IZxn8g" id="(0.872093023255814,0.5227272727272727)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_JV-GwNV2EfCDRbm2IZxn8g" type="4001" source="_nxNWoNV1EfCDRbm2IZxn8g" target="_nDbqoNV1EfCDRbm2IZxn8g">
+    <children xmi:type="notation:DecorationNode" xmi:id="_JV-GxNV2EfCDRbm2IZxn8g" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_JV-GxdV2EfCDRbm2IZxn8g" x="-8" y="-8"/>
+    </children>
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_JV-GwdV2EfCDRbm2IZxn8g" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_JV-GwtV2EfCDRbm2IZxn8g" fontName="Segoe UI"/>
+    <element xmi:type="statemachines:Transition" href="WASM.bum#http://soton.ac.uk/models/eventb/statemachines/2014::Transition::WASM.WithdrawalSM._JV-GxtV2EfCDRbm2IZxn8g"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_JV-Gw9V2EfCDRbm2IZxn8g" points="[25, -22, -6, 80]$[25, -83, -6, 19]"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JWAjANV2EfCDRbm2IZxn8g" id="(0.8255813953488372,0.5681818181818182)"/>
+  </edges>
+</notation:Diagram>

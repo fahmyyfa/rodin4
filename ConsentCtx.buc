@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<org.eventb.core.contextFile org.eventb.core.configuration="org.eventb.core.fwd" version="3">
-    <org.eventb.core.carrierSet name="'" org.eventb.core.identifier="PATIENTS"/>
-    <org.eventb.core.carrierSet name="(" org.eventb.core.identifier="SESSIONS"/>
-    <org.eventb.core.carrierSet name=")" org.eventb.core.identifier="AUTHORIZED_USERS"/>
-    <org.eventb.core.carrierSet name="*" org.eventb.core.identifier="ROLES"/>
-    <org.eventb.core.carrierSet name="+" org.eventb.core.identifier="FIELDS"/>
-    <org.eventb.core.carrierSet name="," org.eventb.core.identifier="STATUSES"/>
-    <org.eventb.core.carrierSet name="-" org.eventb.core.identifier="CONSENTS"/>
-    <org.eventb.core.carrierSet name="." org.eventb.core.identifier="QUERIES"/>
-    <org.eventb.core.constant name="/" org.eventb.core.identifier="NursingStaff"/>
-    <org.eventb.core.constant name="0" org.eventb.core.identifier="Oncologist"/>
-    <org.eventb.core.constant name="1" org.eventb.core.identifier="LabStaff"/>
-    <org.eventb.core.constant name="2" org.eventb.core.identifier="LegalStaff"/>
-    <org.eventb.core.constant name="3" org.eventb.core.identifier="LegalApprover"/>
-    <org.eventb.core.constant name="4" org.eventb.core.identifier="Void"/>
-    <org.eventb.core.constant name="5" org.eventb.core.identifier="Approved"/>
-    <org.eventb.core.constant name="6" org.eventb.core.identifier="Rejected"/>
-    <org.eventb.core.axiom name="7" org.eventb.core.label="axm1" org.eventb.core.predicate="NursingStaff ∈ ROLES ∧ Oncologist ∈ ROLES ∧ LabStaff ∈ ROLES ∧  LegalStaff ∈ ROLES ∧ LegalApprover ∈ ROLES"/>
-    <org.eventb.core.axiom name="8" org.eventb.core.label="axm2" org.eventb.core.predicate="Void ∈ STATUSES ∧ Approved ∈ STATUSES ∧ Rejected ∈ STATUSES"/>
+<org.eventb.core.contextFile org.eventb.core.configuration="org.eventb.core.fwd" org.eventb.core.generated="false" version="3">
+    <org.eventb.core.carrierSet name="'" org.eventb.core.generated="false" org.eventb.core.identifier="PATIENTS"/>
+    <org.eventb.core.carrierSet name="(" org.eventb.core.generated="false" org.eventb.core.identifier="SESSIONS"/>
+    <org.eventb.core.carrierSet name=")" org.eventb.core.generated="false" org.eventb.core.identifier="AUTHORIZED_USERS"/>
+    <org.eventb.core.carrierSet name="*" org.eventb.core.generated="false" org.eventb.core.identifier="ROLES"/>
+    <org.eventb.core.carrierSet name="+" org.eventb.core.generated="false" org.eventb.core.identifier="FIELDS"/>
+    <org.eventb.core.carrierSet name="," org.eventb.core.generated="false" org.eventb.core.identifier="STATUSES"/>
+    <org.eventb.core.carrierSet name="-" org.eventb.core.generated="false" org.eventb.core.identifier="CONSENTS"/>
+    <org.eventb.core.carrierSet name="." org.eventb.core.generated="false" org.eventb.core.identifier="QUERIES"/>
+    <org.eventb.core.constant name="/" org.eventb.core.generated="false" org.eventb.core.identifier="NursingStaff"/>
+    <org.eventb.core.constant name="0" org.eventb.core.generated="false" org.eventb.core.identifier="Oncologist"/>
+    <org.eventb.core.constant name="1" org.eventb.core.generated="false" org.eventb.core.identifier="LabStaff"/>
+    <org.eventb.core.constant name="2" org.eventb.core.generated="false" org.eventb.core.identifier="LegalStaff"/>
+    <org.eventb.core.constant name="3" org.eventb.core.generated="false" org.eventb.core.identifier="LegalApprover"/>
+    <org.eventb.core.constant name="4" org.eventb.core.generated="false" org.eventb.core.identifier="Void"/>
+    <org.eventb.core.constant name="5" org.eventb.core.generated="false" org.eventb.core.identifier="Approved"/>
+    <org.eventb.core.constant name="6" org.eventb.core.generated="false" org.eventb.core.identifier="Rejected"/>
+    <org.eventb.core.axiom name="7" org.eventb.core.generated="false" org.eventb.core.label="axm1" org.eventb.core.predicate="NursingStaff ∈ ROLES ∧ Oncologist ∈ ROLES ∧ LabStaff ∈ ROLES ∧  LegalStaff ∈ ROLES ∧ LegalApprover ∈ ROLES"/>
+    <org.eventb.core.axiom name="8" org.eventb.core.generated="false" org.eventb.core.label="axm2" org.eventb.core.predicate="Void ∈ STATUSES ∧ Approved ∈ STATUSES ∧ Rejected ∈ STATUSES"/>
 </org.eventb.core.contextFile>
